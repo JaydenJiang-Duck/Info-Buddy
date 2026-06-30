@@ -1,6 +1,9 @@
 # Info-Buddy
 A small tabletop device that displays different types of information on a screen as you turn a knob. The types of information include: Time, Date, Humidity, and temperature in both C and F.
 
+Why?
+When I got my first Arduino kit, I wanted to use everything for a project. But since it's my first project, I wanted to test whether everything is simple and can integrate. It functioned like the clock that was already on my desk, one of my main reasons for building it. The final reason was to make good use of the space on my desk. Thanks for reading!
+
 Materials:
 - Arduino Nano ESP 32
 - OLED 0.96 Screen
